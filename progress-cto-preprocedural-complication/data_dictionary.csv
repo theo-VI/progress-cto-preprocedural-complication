@@ -1,0 +1,35 @@
+field,meaning,type,notes
+predictor_01,Age,continuous,Years; also used by comparator and age subgroup
+predictor_02,Calcification,ordinal,Ordered code; severe calcification = 4 for comparator
+predictor_03,Stump morphology,nominal,
+predictor_04,Side branch at proximal cap,binary/categorical,
+predictor_05,Prior target-lesion attempt,binary/categorical,
+predictor_06,Good distal landing zone,binary/categorical,
+predictor_07,Proximal cap ambiguity,binary/categorical,
+predictor_08,Diabetes mellitus,binary/categorical,
+predictor_09,Occlusion length (mm),continuous,Millimeters; also used by comparator
+predictor_10,Interventional collaterals,binary/categorical,
+predictor_11,BMI,continuous,
+predictor_12,CAD presentation,nominal,
+predictor_13,Prior CABG,binary/categorical,Comparator: 1 = yes; 0 or 2 = no
+predictor_14,Distal opacification,ordinal,
+predictor_15,Peripheral arterial disease,binary/categorical,
+predictor_16,Proximal tortuosity,ordinal,
+predictor_17,Sex,nominal,Sex: 0 = female; 1 = male; 3 = excluded; missing retained
+predictor_18,Prior heart failure,binary/categorical,
+predictor_19,Distal cap at bifurcation,binary/categorical,
+predictor_20,Anemia,binary/categorical,
+outcome_mace,MACE,binary,0 or 1; direct endpoint
+outcome_perforation,Perforation,binary,0 or 1; direct endpoint
+exclusion_field,Initial strategy code,cohort only,Code 4 excluded; missing retained; never a model predictor
+comparator_lvef,Left ventricular ejection fraction,comparator only,Percent; required only when OPEN-CLEAN enabled
+participant_id,Anonymous participant identifier,optional,Repeated values stay together in CV and bootstrap
+center_id,Anonymous center identifier,optional,Center analysis
+procedure_year,Procedure year,optional,Era subgroup split at cohort median
+subgroup_field,Race category,optional,Fairness subgroup
+component_01,Death,binary optional,MACE component audit only
+component_02,Acute myocardial infarction,binary optional,MACE component audit only
+component_03,Repeat intervention,binary optional,MACE component audit only
+component_04,Stroke,binary optional,MACE component audit only
+component_05,Bypass surgery,binary optional,MACE component audit only
+component_06,Pericardiocentesis,binary optional,MACE component audit only
